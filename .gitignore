@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# rag-hvjeu PoC
+rag-hvjeu/pdfs/*.pdf
+rag-hvjeu/data/qdrant_storage/
+rag-hvjeu/data/bm25_index.pkl
